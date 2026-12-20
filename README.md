@@ -1,7 +1,7 @@
 <p align="center">
   <img src="assets/cover.png" alt="@tgstack/fetch-kit" width="100%" />
 </p>
-<!-- COVER_IMAGE_PROMPT: Minimalist modern dark tech banner (16:9, 1600x900) for @tgstack/fetch-kit: sleek glowing emerald and cyan HTTP data streams curving smoothly around a retry loop and token lock icon on a deep obsidian #0B0F17 background, modern developer tool aesthetic -->
+<!-- COVER_IMAGE_PROMPT: Apple-style minimalist product hero cover (16:9, 1600x900) on a clean #F5F5F7 off-white background: centered bold tight-tracked SF Pro sans-serif title "@tgstack/fetch-kit" in #1D1D1F with subtle #86868B subtitle "Resilient fetch with retries and 401 refresh", and below it a minimalist vector circular retry arrow and lock glyph in #0071E3 Apple blue and #D2D2D7 hairlines, generous whitespace -->
 
 # @tgstack/fetch-kit
 
